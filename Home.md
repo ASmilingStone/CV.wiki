@@ -1,0 +1,1 @@
+![微信](https://github.com/ASmilingStone/CV/blob/master/docs/static/image/weixin.jpg)
